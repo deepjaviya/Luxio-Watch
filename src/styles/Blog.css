@@ -1,0 +1,430 @@
+/* -----Blog----- */
+
+/*----------- Main Card---------- */
+
+
+.blog-container {
+    margin-top: 30px;
+}
+
+.blog-detail {
+    padding: 40px 60px;
+}
+
+.blog-heading {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+}
+
+.blog-heading h3 {
+    color: #00B0AD;
+    font-size: 1.2em;
+    font-weight: 600;
+}
+
+.blog-heading h2 {
+    color: #000000;
+    font-weight: 600;
+}
+
+.blog-heading p {
+    color: #777777;
+}
+
+.blog-data {
+    width: 75%;
+    display: flex;
+    gap: 30px;
+    padding: 70px 0px;
+}
+
+
+
+/* -----BlogCard css for blog page----- */
+
+
+
+.card-data.default {
+    flex-wrap: wrap;
+    display: flex;
+    gap: 30px;
+    margin-top: 0px;
+}
+
+.card-data.default .card-1 {
+    display: flex;
+    width: 100%;
+}
+
+
+
+.card-data.default .card-1 img {
+    object-fit: cover;
+    height: auto;
+    width: 50%;
+}
+
+.card-data.default .card-body-1 {
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    gap: 10px;
+    padding: 0px 10px;
+    background-color: rgb(248, 248, 248);
+}
+
+.card-data.default .card-body-1 h5 {
+    font-size: 1.1rem;
+    font-weight: 600;
+}
+
+.card-data.default .card-body-1 h5,
+h6 {
+    margin-bottom: 8px;
+}
+
+.card-data.default .card-body-1 p {
+    margin-bottom: 8px;
+}
+
+
+
+
+/* ----- BlogAll component css ----- */
+
+.all-blog {
+    background-color: rgb(248, 248, 248);
+    padding: 20px;
+    width: 100%;
+}
+
+.search-box {
+    display: flex;
+}
+
+.search-box input {
+    padding: 10px 10px;
+    border: none;
+    border-right: 1px solid gray;
+
+}
+
+.search-box input:focus {
+    outline: none;
+}
+
+.search-box input:active {
+    border: none;
+}
+
+
+.search-box button {
+    border: none;
+    background-color: #00B0AD;
+    padding: 0px 10px;
+    color: white;
+}
+
+.resent-post {
+    margin-top: 40px;
+}
+
+.blog-head h6 {
+    font-weight: 600;
+    font-size: 18px;
+    justify-content: start;
+}
+
+
+
+
+.card-data.miniblog {
+    flex-wrap: wrap;
+    display: flex;
+    gap: 10px;
+    margin-top: 0px;
+}
+
+
+.card-data.miniblog .card-1 {
+    display: flex;
+    width: 100%;
+}
+
+.card-data.miniblog .card-1 img {
+    object-fit: cover;
+    height: auto;
+    width: 40%;
+}
+
+.card-data.miniblog .card-body-1 h5 {
+    font-size: 0.8rem;
+    font-weight: 600;
+}
+
+.card-data.miniblog .card-body-1 h6 {
+    font-size: 0.7rem;
+    font-weight: 600;
+}
+
+
+.card-data.miniblog .card-body-1 p {
+    display: none;
+}
+
+
+
+
+
+.archive {
+    margin-top: 40px;
+}
+
+.archive h6 {
+    font-weight: 600;
+    font-size: 18px;
+}
+
+
+.card-data.blogtitle {
+    flex-wrap: wrap;
+    display: flex;
+    justify-content: start;
+    gap: 15px;
+}
+
+.blogtitle-body {
+    padding: 0px;
+}
+
+.blogtitle-title {
+    font-size: 0.9rem;
+    font-weight: 400;
+}
+
+.blogtitle-title:hover {
+    color: #00B0AD;
+}
+
+
+.blogtitle-img,
+.blogtitle-date,
+.blogtitle-text,
+.blogtitle-read {
+    display: none;
+}
+
+
+/* -----------------Blog-Detail Css --------------*/
+
+.blog-content-1 {
+    width: 80%;
+    display: flex;
+    gap: 30px;
+    padding: 70px 0px;
+}
+
+.blog-head-1 {
+    border: 1px solid #d0d0d0;
+    padding: 20px;
+}
+
+.blog-head-1 h2 {
+    text-align: center;
+    padding-top: 20px;
+}
+
+.blog-head-1 img {
+    width: 100%;
+    padding-top: 20px;
+}
+
+.blog-head-1 p {
+    color: #333333;
+    text-align: justify;
+    font-size: medium;
+    padding-top: 20px;
+}
+
+
+
+@media (max-width: 1024px) {
+    .blog-content-1 {
+        width: 100%;
+    }
+
+    .blog-data {
+        width: 90%;
+    }
+}
+
+@media (max-width: 992px) {
+
+
+    .blog-box {
+        padding: 20px;
+    }
+
+    .blog-data {
+        /* flex-wrap: wrap; */
+        width: 100%;
+        display: flex;
+        justify-content: start;
+        gap: 30px;
+        padding: 70px 0px;
+        padding: 0px;
+    }
+
+    .blog-detail {
+        padding: 40px 10px;
+    }
+
+    .blog-head-1 h2 {
+        font-size: 25px;
+    }
+
+    .blog-heading h2 {
+        margin-bottom: 10px;
+    }
+
+    /* ------default blog card------ */
+
+    div.card-data.default {
+        display: flex;
+        flex-wrap: nowrap;
+        flex-direction: column;
+        gap: 30px;
+        margin-top: 0px;
+    }
+
+
+    .card-data.default .card-1 {
+        display: flex;
+        flex-direction: column;
+        width: 100%;
+    }
+
+    .card-data.default .card-1 img {
+        object-fit: cover;
+        height: auto;
+        width: 100%;
+    }
+
+    .card-data.default .card-body-1 {
+        gap: 0px;
+    }
+
+
+    /* ------miniblog blog card------ */
+
+    .card-data.miniblog .card-1 img {
+        object-fit: cover;
+        height: auto;
+        width: 40%;
+    }
+
+
+
+    /* ----- BlogAll component  ----- */
+
+    .search-box {
+        display: flex;
+        justify-content: center;
+    }
+
+    /* ---------Blog-Detail ---------*/
+
+    .blog-content-1 {
+        width: 100%;
+        display: flex;
+        gap: 30px;
+        padding: 10px;
+    }
+
+
+
+}
+
+
+
+
+
+
+
+@media (max-width: 576px) {
+
+    .blog-box {
+        padding: 20px;
+    }
+
+    .blog-data {
+        flex-wrap: wrap;
+        width: 100%;
+        display: flex;
+        gap: 30px;
+        padding: 70px 0px;
+        padding: 0px;
+    }
+
+    .blog-detail {
+        padding: 40px 0px;
+    }
+
+    .blog-heading h2 {
+        margin-bottom: 10px;
+    }
+
+    /* ------default blog card------ */
+
+
+    .card-data.default .card-1 {
+        display: flex;
+        flex-direction: column;
+        width: 100%;
+    }
+
+    .card-data.default .card-1 img {
+        object-fit: cover;
+        height: auto;
+        width: 100%;
+    }
+
+    .card-data.default .card-body-1 {
+        gap: 0px;
+    }
+
+
+    /* ----- BlogAll component  ----- */
+
+    .search-box {
+        display: flex;
+        justify-content: center;
+    }
+
+
+
+
+    /* ---------Blog-Detail ---------*/
+
+    .blog-content-1 {
+        width: 100%;
+        display: flex;
+        flex-wrap: wrap;
+        gap: 30px;
+        padding: 20px 20px;
+    }
+
+    .blog-head-1 {
+        border: 1px solid #d0d0d0;
+        padding: 10px;
+    }
+
+}
+
+@media (max-width: 576px) {
+   .card-data {
+    padding: 20px;
+   }
+}

@@ -1,0 +1,281 @@
+.img-1 img {
+    width: 100%;
+    height: 400px;
+    margin-top: 70px;
+}
+
+
+
+.benifit-data {
+    display: flex;
+    justify-content: space-around;
+    /* background-color: #00B0AD; */
+    background-color: rgb(248, 248, 248);
+    margin: 0px 60px 70px 60px;
+    padding: 30px 0px;
+}
+
+.benifit {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 40px;
+}
+
+.benifit p {
+    margin: 0px;
+    font-size: 15px;
+    color: #00B0AD;
+}
+
+
+
+.about-store {
+    padding: 0px 60px;
+}
+
+.about-headline {
+    text-align: center;
+    padding: 0px 100px;
+}
+
+.about-headline p {
+    color: black;
+    font-size: large;
+    margin-top: 20px;
+}
+
+
+
+
+/* -----------Main blog card css----------- */
+
+.card-data {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    margin-top: 40px;
+}
+
+.card-1 {
+    cursor: pointer;
+}
+
+.card-img-top-1 {
+    padding: 0px;
+    width: 100%;
+    height: auto;
+}
+
+
+.card-body-1 {
+    padding: 10px;
+    background-color: rgb(248, 248, 248);
+}
+
+
+.date {
+    color: #00B0AD;
+    font-weight: 500;
+    margin-bottom: 8px;
+}
+
+.card-title-1 {
+    font-size: 1.1rem;
+    font-weight: 700;
+    margin-bottom: 8px;
+}
+
+.card-text-1 {
+    font-size: 15px;
+    color: black;
+    text-align: justify;
+    margin-bottom: 8px;
+}
+
+.read {
+    font-size: 16px;
+    font-weight: bold;
+    color: black;
+    margin-bottom: 8px;
+}
+
+.read:hover {
+    color: #00B0AD;
+}
+
+
+.logo-container {
+    padding: 60px 60px;
+}
+
+@media (max-width : 1200px) {
+    .img-1 img {
+        height: 300px;
+    }
+
+
+    .benifit-data {
+        margin: 0px 20px 40px 20px;
+    }
+
+    .about-store {
+        padding: 0px 20px;
+    }
+
+    .about-headline {
+        text-align: center;
+        padding: 0px 30px;
+    }
+
+    .about-headline p {
+        color: #777777;
+        font-size: large;
+        margin-top: 15px;
+    }
+
+    .image-2 img {
+        height: 380px;
+    }
+
+    .about-data_1 p {
+        margin-bottom: 0px;
+    }
+
+     .about-data_2 p {
+        margin-bottom: 0px;
+    }
+
+    .about-data_1 h2{
+        font-size: 32px;
+    }
+
+    .logo-container {
+        padding: 40px 20px;
+    }
+
+}
+
+
+@media (max-width : 992px) {
+    .img-1 img {
+        height: 300px;
+    }
+
+
+    .benifit-data {
+        margin: 0px 20px 40px 20px;
+    }
+
+    .about-store {
+        padding: 0px 20px;
+    }
+
+    .about-headline {
+        text-align: center;
+        padding: 0px 30px;
+    }
+
+    .about-headline p {
+        color: #777777;
+        font-size: large;
+        margin-top: 15px;
+    }
+
+    .image-2 img {
+        height: 380px;
+    }
+
+    .about-data_1 p {
+        margin-bottom: 0px;
+    }
+
+     .about-data_2 p {
+        margin-bottom: 0px;
+    }
+
+    .about-data_1 h2{
+        font-size: 32px;
+    }
+
+    .logo-container {
+        padding: 40px 20px;
+    }
+
+}
+
+
+
+@media (max-width : 576px) {
+
+    .img-1 img {
+        height: 150px;
+    }
+
+     .image-2 img {
+        height: 250px;
+    }
+
+    .about-data_1 h2 {
+        font-size: 25px;
+    }
+
+    .about-data_1 span {
+        font-size: 25px;
+    }
+
+    .detail-box {
+        padding: 10px 0px;
+    }
+
+    .benifit-data {
+        margin: 0px 10px 40px 10px;
+    }
+
+    .benifit p {
+        font-size: 9px;
+    }
+
+    .about-headline p {
+        font-size: medium;
+    }
+
+    .card-data {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 15px;
+    }
+
+    .about-store {
+        padding: 0px 10px;
+    }
+
+    .about-headline {
+        padding: 0px;
+    }
+
+    .card-body-1 {
+        text-align: justify;
+    }
+
+    .card-body-1 h5 {
+        font-size: 13px;
+    }
+
+    .card-body-1 p {
+        font-size: 12px;
+        color: black;
+    }
+
+    .logo-container {
+        padding: 40px 10px;
+    }
+}
+
+
+@media (min-width : 344px) and (max-width : 360px) {
+    .heading h2 {
+        font-size: 22px;
+    }
+}

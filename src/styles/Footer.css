@@ -1,0 +1,187 @@
+/* -------------Footer---------- */
+
+.footer {
+    background-color: black;
+    color: white;
+    padding: 40px 0;
+}
+
+.footer-detail {
+    max-width: 1200px;
+    margin: 0 auto;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+}
+
+.footer-data, .feature, .furrion-form {
+    flex: 1 1 calc(25% - 20px);
+    margin: 10px;
+}
+
+.footer-logo .logo-1  {
+    height: 50px;
+    width: 150px;
+    margin-bottom: 20px;
+}
+
+.logo-1 {
+  width: 200px;           
+  height: 100px;      
+  background-size: contain;
+  background-repeat: no-repeat;
+  background-position: center;
+  filter: brightness(0) invert(1);
+}
+
+
+.social i {
+    padding: 10px;
+    font-size: 20px;
+    cursor: pointer;
+}
+
+.feature h5 {
+    margin-bottom: 15px;
+}
+
+.feature ul {
+    padding: 0;
+    list-style: none;
+}
+
+.feature ul li {
+    line-height: 1.8;
+    color: rgb(200, 200, 200);
+}
+
+.sign-up {
+    display: flex;
+    align-items: center;
+    font-size: 16px;
+    gap: 5px;
+    margin-bottom: 15px;
+    margin-top: 5px;
+}
+
+.sign-up p {
+    font-size:12px ;
+    padding-top: 5px;
+}
+
+.sign-up i {
+    margin-bottom:10px ;
+}
+
+
+.email-address input {
+    outline: none;
+    border: none;
+    border-bottom: 2px solid white;
+    width: 100%;
+    background-color: black;
+    color: white;
+    padding: 5px;
+}
+
+.email-address input::placeholder {
+    color: white;
+}
+
+.email-address input:focus {
+    border-color: #00B0AD;
+}
+
+.btn-box-1.btn-1 {
+    text-decoration: none;
+    padding: 10px 20px;
+    /* background-color: purple; */
+    color: white;
+    border-radius: 5px;
+    display: inline-block;
+    margin-top: 20px                ;
+}
+
+
+
+
+
+@media (max-width: 992px) {
+    .footer-detail {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .footer-data, .feature, .furrion-form {
+        flex: 1 1 100%;
+        text-align: center;
+        margin: 10px 0;
+    }
+
+    .sign-up p {
+        margin-bottom: 5px;
+    }
+}
+
+
+@media (max-width: 768px) {
+    .social i {
+        font-size: 18px;
+        padding: 8px;
+    }
+
+    .sign-up {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .sign-up p {
+        margin-bottom: 8px;
+    }
+
+    .email-address input {
+        font-size: 14px;
+    }
+
+    .btn-box.btn-1 {
+        padding: 8px 16px;
+        font-size: 10px;
+    }
+}
+
+@media (max-width: 576px) {
+
+    .footer-detail {
+        padding: 10px;
+        gap: 10px;
+    }
+
+    .sign-up {
+        font-size: 14px;
+        flex-direction: row;
+    }
+
+    .sign-up i {
+        padding-top: 8px;
+    }
+}
+
+
+/* --------------copyright------------- */
+
+
+.copyright {
+    background-color: white;
+}
+
+.copy {
+    text-align: center;
+    font-size: 15px;
+    font-weight: bolder;
+    padding: 20px;
+}
+
+.copy p {
+    color: black;
+}
+

@@ -1,0 +1,265 @@
+/* -------------ProductFilter----------- */
+
+.product-store {
+  position: sticky;
+  top: 70px;
+}
+
+.product-filter h2 {
+  font-size: 20px;
+  color: #00B0AD;
+  font-weight: 600;
+}
+
+.product-filter ul {
+  padding: 0rem;
+}
+
+.product-filter ul li {
+  list-style-type: none;
+  font-size: 15px;
+  display: flex;
+  gap: 10px;
+  margin-bottom: 10px;
+  padding: 0rem;
+}
+
+
+/* .product-filter ul {
+  padding: 0px;
+} */
+
+
+/*--------- MensProduct css-------------- */
+
+.product-all {
+  width: 100%;
+  display: flex;
+  padding: 20px;
+  gap: 20px;
+}
+
+
+
+.product-view {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 20px;
+}
+
+
+
+
+
+.filter-toggle-btn {
+  display: none;
+  text-align: right;
+  padding: 10px 20px;
+}
+
+.filter-toggle-btn button {
+  padding: 8px 16px;
+  background-color: #00B0AD;
+  color: white;
+  border: none;
+  border-radius: 4px;
+  font-size: 16px;
+}
+
+
+.sidebar {
+  width: 18%;
+}
+
+.sidebar .close-btn {
+  display: none;
+  text-align: right;
+  margin-bottom: 10px;
+}
+
+@media (max-width: 1200px) {
+
+  .product-all {
+    padding: 10px;
+    display: flex;
+    gap: 10px;
+
+  }
+
+  .product-view {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+  }
+
+  .grid-item .movie-card img {
+    height: 220px;
+  }
+
+  .sidebar {
+    width: 28%;
+  }
+
+  .product-filter ul li {
+    font-size: 14px;
+  }
+}
+
+
+@media (max-width: 992px) {
+
+  .product-all {
+    width: 100%;
+    padding: 10px;
+    display: flex;
+    gap: 10px;
+
+  }
+
+  .grid-item .movie-card img {
+    height: 220px;
+  }
+
+  .sidebar {
+    width: 35%;
+  }
+
+
+  .product-view {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+  }
+
+  .product-filter ul li {
+    font-size: 14px;
+  }
+
+}
+
+
+@media screen and (max-width: 768px) {
+  .product-all {
+    flex-direction: column;
+  }
+
+  .filter-toggle-btn {
+    display: block;
+  }
+
+  .sidebar {
+    position: fixed;
+    top: 0;
+    left: -100%;
+    width: 80%;
+    height: 100%;
+    background: white;
+    z-index: 999;
+    overflow-y: auto;
+    transition: left 0.3s ease-in-out;
+    padding: 20px;
+    box-shadow: 2px 0 5px rgba(0, 0, 0, 0.2);
+  }
+
+  .sidebar.show {
+    left: 0;
+  }
+
+  .sidebar .close-btn {
+    display: block;
+  }
+
+  .product-view {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+@media (max-width: 576px) {
+
+  .product-all {
+    padding: 10px;
+
+  }
+
+  .product-view {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 10px;
+  }
+
+  .grid-item .movie-card img {
+    height: 180px;
+  }
+
+}
+
+
+/* Mobile Filter Button Container */
+.mobile-filter-container {
+  display: none; /* hidden by default on desktop */
+  text-align: center;
+  margin-top: 15px;
+}
+
+/* Mobile Filter Button */
+.mobile-filter-btn {
+  padding: 10px 20px;
+  background-color: white;
+  display: flex;
+  align-items: center;
+  color: #000000;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.mobile-filter-btn:hover {
+  color: #00B0AD;
+}
+
+/* Sidebar for mobile */
+.sidebar {
+  width: 250px;
+  position: relative;
+  transition: 0.3s;
+}
+
+@media (max-width: 768px) {
+  .mobile-filter-container {
+    display: block; /* show only on mobile */
+  }
+
+  .sidebar {
+    position: fixed;
+    top: 0;
+    left: -100%;
+    height: 100%;
+    z-index: 999;
+    box-shadow: 2px 0 5px rgba(0,0,0,0.2);
+  }
+
+  .sidebar.show {
+    left: 0;
+  }
+}
+
+/* Close Button */
+.close-btn {
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  font-size: 24px;
+  background: none;
+  border: none;
+  cursor: pointer;
+}
+
+/* Apply Button */
+.apply-btn {
+  margin-top: 20px;
+  padding: 10px 10px;
+  width: 100%;
+  background-color:#00B0AD;
+  color: #fff;
+  border: none;
+  cursor: pointer;
+  border-radius: 5px;
+}
